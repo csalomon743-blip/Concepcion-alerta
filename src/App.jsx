@@ -11,7 +11,7 @@ const firebaseConfig = {
   storageBucket: "alerta---concepcion.appspot.com",
   messagingSenderId: "TU_SENDER_ID",
   appId: "TU_APP_ID"
-};
+}; 
 
 const app = initializeApp(firebaseConfig);
 const db = getFirestore(app);
