@@ -4,14 +4,16 @@ import 'leaflet/dist/leaflet.css';
 import { initializeApp } from 'firebase/app';
 import { getFirestore, collection, addDoc, onSnapshot, query, orderBy } from 'firebase/firestore';
 
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "TU_API_KEY",
+  apiKey: "AIzaSyBxr8D2MR-EopN3lNTwlE2mrzqRPHNOT0Y",
   authDomain: "alerta---concepcion.firebaseapp.com",
   projectId: "alerta---concepcion",
-  storageBucket: "alerta---concepcion.appspot.com",
-  messagingSenderId: "TU_SENDER_ID",
-  appId: "TU_APP_ID"
-}; 
+  storageBucket: "alerta---concepcion.firebasestorage.app",
+  messagingSenderId: "728415582161",
+  appId: "1:728415582161:web:310f226b24fbd10fdd12f0",
+  measurementId: "G-HG6HKKG7GS"
+};
 
 const app = initializeApp(firebaseConfig);
 const db = getFirestore(app);
